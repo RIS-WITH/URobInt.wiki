@@ -6,4 +6,4 @@ Welcome to the URobInt wiki!
 
 
 # Use the Project 
-    [FirstPerson](firstPerson.md)
+    [FirstPerson|https://github.com/RIS-WITH/URobInt/blob/master/README.md]
