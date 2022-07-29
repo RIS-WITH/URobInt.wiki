@@ -6,4 +6,7 @@ Welcome to the URobInt wiki!
 
 
 # Use the Project 
-    [FirstPerson|https://github.com/RIS-WITH/URobInt/blob/master/README.md]
+[FirstPerson](UseInUnreal\firstPerson.md)
+
+
+<img src="images\auto_possess_player_vr.png" width="60%">
