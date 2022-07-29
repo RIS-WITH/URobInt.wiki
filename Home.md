@@ -15,17 +15,17 @@ If your map is not already loaded, open the 'content Drawer' bottom left, go to 
 
 ## Build the map
 > It's is highly recommended to build before playing, to do so, go to the top bar, look for Build->Build all levels and white for it to be finished.   
-> <img src="images\build_allLevels.png" width='100%'>
+> <img src="images/build_allLevels.png" width='100%'>
 > At the start of the build process errors and warning like this will pop up : 
-> <img src="images\issue_during_build.png" width='60%'>  
+> <img src="images/issue_during_build.png" width='60%'>  
 > But wait until the build process finish, you can follow the progress in the right bottom corner 
-> <img src="images\build_process.png" width="50%">  
+> <img src="images/build_process.png" width="50%">  
 > When the build process is finished, the previous error disappears.  
 
 > Disregard the warnings due to BP_door_*, they are related to the automatic import process. 
 
 ## Select Mode
-1) [First Person](UseInUnreal\firstPerson.md)
+1) [First Person](UseInUnreal/firstPerson.md)
 1) [Virtual Reality](UseInUnreal/vr.md)
 
 
