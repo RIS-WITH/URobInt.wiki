@@ -25,13 +25,8 @@ If your map is not already loaded, open the 'content Drawer' bottom left, go to 
 > Disregard the warnings due to BP_door_*, they are related to the automatic import process. 
 
 ## Select Mode
-<<<<<<< HEAD
-1) [First Person](firstPerson.md)
-1) [Virtual Reality](vr.md)
-=======
-1) [First Person](https://github.com/RIS-WITH/URobInt/wiki/UseInUnreal/firstPerson)
-1) [Virtual Reality](https://github.com/RIS-WITH/URobInt/wiki/UseInUnreal/vr)
->>>>>>> d4b599ada47ce7f5f14ff9f3cfb42f9abbdc77c4
+1) [First Person](https://github.com/RIS-WITH/URobInt/wiki/firstPerson)
+1) [Virtual Reality](https://github.com/RIS-WITH/URobInt/wiki/vr)
 
 
 <img src="images\auto_possess_player_vr.png" width="60%">
