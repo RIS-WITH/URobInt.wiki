@@ -25,8 +25,8 @@ If your map is not already loaded, open the 'content Drawer' bottom left, go to 
 > Disregard the warnings due to BP_door_*, they are related to the automatic import process. 
 
 ## Select Mode
-1) [First Person](UseInUnreal/firstPerson.md)
-1) [Virtual Reality](UseInUnreal/vr.md)
+1) [First Person](firstPerson.md)
+1) [Virtual Reality](vr.md)
 
 
 <img src="images\auto_possess_player_vr.png" width="60%">
