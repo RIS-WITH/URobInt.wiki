@@ -4,9 +4,9 @@
 
  If you want to play the project in Virtual Reality : 
  1) First start the wireless link if needed like Vive Wireless   
- <img src="images/vive_wireless.png" width='40%'>
+ <img src="../images/vive_wireless.png" width='40%'>
  1) Start steamVR   
- <img src="images/steamVR.PNG" width='40%'>
+ <img src="../images/steamVR.PNG" width='40%'>
  1) if all this stuff ready : launch the project in Unreal Engine. 
 
 ## VR use in Unreal Engine 5
