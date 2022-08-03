@@ -28,5 +28,7 @@ If your map is not already loaded, open the 'content Drawer' bottom left, go to 
 1) [First Person](https://github.com/RIS-WITH/URobInt/wiki/firstPerson)
 1) [Virtual Reality](https://github.com/RIS-WITH/URobInt/wiki/vr)
 
-
-<img src="images\auto_possess_player_vr.png" width="60%">
+## Scene modification :
+1) Export the environnement from Blender
+1) Add a new blender environnement in Unreal
+1) Update the current environnement

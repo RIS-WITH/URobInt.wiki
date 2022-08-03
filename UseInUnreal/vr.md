@@ -13,14 +13,13 @@
 
 Be sure that the 'FirstPersonChracter' actor in your map 'Auto Possess Player' is set to 'Disabled' (it is by default, just if you use the first person mode don't forget to change it back).
 
-Launch vive wireless, connect your vr headset to vive by following the instruction.
+<img src="../images/auto_possess_player_vr.png" width='40%'>
 
-Once you are connected launch steam then steam vr, your headset should be detected by steam vr.
+If you unreal project was open before Vive Wireless and SteamVr please, close and reopen it.
 
-If you unreal project was open before vive, relaunch it.
-
-On unreal if your map is not already loaded, open the 'content Drawer' bottom left, go to All->Content->experiments->name of the project you want to load->maps and then double click on the map with the same name as the project.
+If your map is not already load you can load it like in fisrt person.(load)
 
 Click one the 3 dot next to the green play button on top of the map and select the mode VR Preview.
+<img src='../images/vr_viewport.png' width="60%">
 
-The game should launch by itself, to stop it press echap on your keyboard on the relaunch it use the green play button
+The game should launch by itself, to stop it press the escape key on your keyboard on the relaunch it use the green play button
